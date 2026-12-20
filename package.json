@@ -1,0 +1,22 @@
+{
+  "name": "kepsek-digital-smp",
+  "version": "1.1.0",
+  "description": "Aplikasi web offline untuk kepala sekolah SMP: agenda, pembinaan guru, notulen, surat, dan dokumen kerja.",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "build:www": "node scripts/build-www.mjs",
+    "build:site": "node scripts/build-www.mjs _site"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/cli": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0"
+  }
+}

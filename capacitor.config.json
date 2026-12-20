@@ -1,0 +1,6 @@
+{
+  "appId": "id.kepsekdigital.smp",
+  "appName": "Kepsek Digital SMP",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

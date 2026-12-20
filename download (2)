@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+Thumbs.db
+_site/
+www/
+android/
+*.log
+.env
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.apk
